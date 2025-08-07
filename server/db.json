@@ -1,0 +1,29 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "text": "fare la spesa",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "text": "studiare angular",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "text": "andare al mare",
+      "completed": true
+    },
+    {
+      "id": "ac4f",
+      "text": "dsfdsf",
+      "completed": false
+    },
+    {
+      "id": "1140",
+      "text": "fsdfdsf",
+      "completed": false
+    }
+  ]
+}

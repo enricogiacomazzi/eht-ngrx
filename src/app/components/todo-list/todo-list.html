@@ -1,0 +1,16 @@
+
+
+<ul>
+    @for (todo of todos(); track todo.id) {
+        <ng-todo-list-item 
+            [todo]="todo" 
+            (toggleTodo)="toggle(todo)" 
+            (removeTodo)="remove(todo)" 
+        />
+    }
+</ul>
+
+<br><br>
+<button (click)="showAdd()">Add</button>
+
+<ng-todo-list-add />

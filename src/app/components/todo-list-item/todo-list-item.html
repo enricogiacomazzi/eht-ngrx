@@ -1,0 +1,6 @@
+
+<li>
+    <span [class.done]="todo().completed">{{todo().text}}</span> &nbsp;
+    <button (click)="toggleTodo.emit()">{{todo().completed ? 'V' : 'X'}}</button>  &nbsp;
+    <button (click)="removeTodo.emit()">delete</button>
+</li>

@@ -1,0 +1,9 @@
+
+
+<dialog #dlg>
+    <form [formGroup]="frm" (ngSubmit)="add()">
+        <input type="text" formControlName="text" /> &nbsp;
+        <input type="submit" value="Add">&nbsp;
+        <button type="button" (click)="close()">X</button>
+    </form>
+</dialog>
